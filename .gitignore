@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# trained models are rebuilt automatically on first run
+model.joblib
+.gradio/
